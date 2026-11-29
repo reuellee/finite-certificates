@@ -6,7 +6,7 @@ Explicit, machine-checkable mathematical research: numerical search may suggest 
 
 - **Browse the results:** [results index](#results-index).
 - **Check a certificate:** [verification instructions](#verification) and the README in the relevant project directory.
-- **Follow 9DVL:** [the theorem prospectus](ai/omreal/9DVL_THEOREM_PROSPECTUS.md), [canonical status](ai/omreal/NINE_DIAGONAL_STATUS_V7.md), and the [latest bounded D9 path-bank checkpoint](research/d9_path_bank_20261125/README.md).
+- **Follow 9DVL:** [the theorem prospectus](ai/omreal/9DVL_THEOREM_PROSPECTUS.md), [canonical status](ai/omreal/NINE_DIAGONAL_STATUS_V7.md), the [D3 shared-plane checkpoint](research/d3_shared_plane_cut_20261129/REPORT.md), and the [D9 path-bank checkpoint](research/d9_path_bank_20261125/README.md).
 - **Explore the detailed research record:** [previous front-page research history](README_RESEARCH_HISTORY.md) and [`reviews/`](reviews/).
 
 ## Selected results and research
@@ -27,7 +27,7 @@ The latest [D9 path-bank checkpoint](research/d9_path_bank_20261125/README.md) c
 
 The machine-checkable canonical [V10 state](ai/omreal/data/CANONICAL_RESEARCH_STATE_V10.json) has a dedicated [V10 verifier](ai/omreal/verify_canonical_research_state_v10.py). The earlier [V9 state](ai/omreal/data/CANONICAL_RESEARCH_STATE_V9.json), [V9 verifier](ai/omreal/verify_canonical_research_state_v9.py), and [V6 status](ai/omreal/NINE_DIAGONAL_STATUS_V6.md) remain historical checkpoints.
 
-The diagonal-three work has exact local and finite certificates, but global coverage and the remaining homological obligations are open. See the [canonical status](ai/omreal/NINE_DIAGONAL_STATUS_V7.md) and [the detailed historical record](README_RESEARCH_HISTORY.md).
+The [D3 shared-plane checkpoint](research/d3_shared_plane_cut_20261129/REPORT.md) proves noncompactness for ten whole-source orbits and reduces the local working remainder from 854,777 to 854,767. Universal triple-wall noncompactness and D3 remain open. See the [canonical status](ai/omreal/NINE_DIAGONAL_STATUS_V7.md) and [the detailed historical record](README_RESEARCH_HISTORY.md).
 
 ### Non-realizability and other work
 
