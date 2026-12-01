@@ -1,0 +1,365 @@
+{
+  "status": "PASS",
+  "input_sha256": "5b64f302b87ad0a0277d88862c05c4af3305dee8ee481045d531c1533a96ba45",
+  "input_rows": 854777,
+  "catalog_sha256": "3984ce87e11fd59d804e59568177248e218cd1c7bb07aae0a9f9f746858728bc",
+  "exact_literal_identities": 15,
+  "verified_whole_sources": 10,
+  "remaining_rows": 854767,
+  "remaining_sha256": "12c358801d53af1dfeeb88e2636cccbfd996a45da0a45451bcaf27968a556987",
+  "adversarial_corruptions_rejected": "4/4",
+  "corruptions": [
+    {
+      "name": "corrupt_shared_plane",
+      "rejected": true,
+      "reason": "Shared plane condition failed"
+    },
+    {
+      "name": "corrupt_moving_label",
+      "rejected": true,
+      "reason": "Moving label not in shared plane"
+    },
+    {
+      "name": "corrupt_common_vertex",
+      "rejected": true,
+      "reason": "Common vertex w not shared by R2, R3, Cf0, Cf1"
+    },
+    {
+      "name": "corrupt_roles_swap_AB",
+      "rejected": true,
+      "reason": "Expected c-degrees (1,2,2), got (2, 1, 2)"
+    }
+  ],
+  "records": [
+    {
+      "row_index": 166156,
+      "triple": [
+        2267,
+        4306,
+        21883
+      ],
+      "roles_ABC": [
+        0,
+        1,
+        2
+      ],
+      "shared_plane": [
+        2,
+        4,
+        6
+      ],
+      "moving_label": 6,
+      "common_vertex": 7,
+      "forbidden_planes": [
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "exact_rational_check": "PASS"
+    },
+    {
+      "row_index": 166222,
+      "triple": [
+        2267,
+        4306,
+        23692
+      ],
+      "roles_ABC": [
+        0,
+        1,
+        2
+      ],
+      "shared_plane": [
+        2,
+        4,
+        6
+      ],
+      "moving_label": 6,
+      "common_vertex": 7,
+      "forbidden_planes": [
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "exact_rational_check": "PASS"
+    },
+    {
+      "row_index": 537442,
+      "triple": [
+        5563,
+        612,
+        21774
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane": [
+        0,
+        1,
+        2
+      ],
+      "moving_label": 2,
+      "common_vertex": 3,
+      "forbidden_planes": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "exact_rational_check": "PASS"
+    },
+    {
+      "row_index": 537451,
+      "triple": [
+        5563,
+        612,
+        21897
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane": [
+        0,
+        1,
+        2
+      ],
+      "moving_label": 2,
+      "common_vertex": 3,
+      "forbidden_planes": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "exact_rational_check": "PASS"
+    },
+    {
+      "row_index": 537454,
+      "triple": [
+        5563,
+        612,
+        21917
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane": [
+        0,
+        1,
+        2
+      ],
+      "moving_label": 2,
+      "common_vertex": 3,
+      "forbidden_planes": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "exact_rational_check": "PASS"
+    },
+    {
+      "row_index": 537459,
+      "triple": [
+        5563,
+        612,
+        22485
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane": [
+        0,
+        1,
+        2
+      ],
+      "moving_label": 2,
+      "common_vertex": 3,
+      "forbidden_planes": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "exact_rational_check": "PASS"
+    },
+    {
+      "row_index": 830705,
+      "triple": [
+        5563,
+        9715,
+        12009
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane": [
+        0,
+        1,
+        2
+      ],
+      "moving_label": 2,
+      "common_vertex": 3,
+      "forbidden_planes": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "exact_rational_check": "PASS"
+    },
+    {
+      "row_index": 830710,
+      "triple": [
+        5563,
+        9715,
+        12097
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane": [
+        0,
+        1,
+        2
+      ],
+      "moving_label": 2,
+      "common_vertex": 3,
+      "forbidden_planes": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "exact_rational_check": "PASS"
+    },
+    {
+      "row_index": 830730,
+      "triple": [
+        5563,
+        9715,
+        20213
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane": [
+        0,
+        1,
+        2
+      ],
+      "moving_label": 2,
+      "common_vertex": 3,
+      "forbidden_planes": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "exact_rational_check": "PASS"
+    },
+    {
+      "row_index": 830736,
+      "triple": [
+        5563,
+        9715,
+        20692
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane": [
+        0,
+        1,
+        2
+      ],
+      "moving_label": 2,
+      "common_vertex": 3,
+      "forbidden_planes": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "exact_rational_check": "PASS"
+    }
+  ]
+}

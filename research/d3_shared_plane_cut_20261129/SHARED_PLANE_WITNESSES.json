@@ -1,0 +1,167 @@
+{
+  "input_sha256": "5b64f302b87ad0a0277d88862c05c4af3305dee8ee481045d531c1533a96ba45",
+  "input_rows": 854777,
+  "newly_certified_whole_sources": 10,
+  "witnesses": [
+    {
+      "row_index": 166156,
+      "triple": [
+        2267,
+        4306,
+        21883
+      ],
+      "roles_ABC": [
+        0,
+        1,
+        2
+      ],
+      "shared_plane_id": 28,
+      "moving_label": 6,
+      "common_vertex": 7
+    },
+    {
+      "row_index": 166222,
+      "triple": [
+        2267,
+        4306,
+        23692
+      ],
+      "roles_ABC": [
+        0,
+        1,
+        2
+      ],
+      "shared_plane_id": 28,
+      "moving_label": 6,
+      "common_vertex": 7
+    },
+    {
+      "row_index": 537442,
+      "triple": [
+        5563,
+        612,
+        21774
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane_id": 0,
+      "moving_label": 2,
+      "common_vertex": 3
+    },
+    {
+      "row_index": 537451,
+      "triple": [
+        5563,
+        612,
+        21897
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane_id": 0,
+      "moving_label": 2,
+      "common_vertex": 3
+    },
+    {
+      "row_index": 537454,
+      "triple": [
+        5563,
+        612,
+        21917
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane_id": 0,
+      "moving_label": 2,
+      "common_vertex": 3
+    },
+    {
+      "row_index": 537459,
+      "triple": [
+        5563,
+        612,
+        22485
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane_id": 0,
+      "moving_label": 2,
+      "common_vertex": 3
+    },
+    {
+      "row_index": 830705,
+      "triple": [
+        5563,
+        9715,
+        12009
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane_id": 0,
+      "moving_label": 2,
+      "common_vertex": 3
+    },
+    {
+      "row_index": 830710,
+      "triple": [
+        5563,
+        9715,
+        12097
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane_id": 0,
+      "moving_label": 2,
+      "common_vertex": 3
+    },
+    {
+      "row_index": 830730,
+      "triple": [
+        5563,
+        9715,
+        20213
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane_id": 0,
+      "moving_label": 2,
+      "common_vertex": 3
+    },
+    {
+      "row_index": 830736,
+      "triple": [
+        5563,
+        9715,
+        20692
+      ],
+      "roles_ABC": [
+        2,
+        0,
+        1
+      ],
+      "shared_plane_id": 0,
+      "moving_label": 2,
+      "common_vertex": 3
+    }
+  ]
+}
