@@ -6,7 +6,7 @@ Explicit, machine-checkable mathematical research: numerical search may suggest 
 
 - **Browse the results:** [results index](#results-index).
 - **Check a certificate:** [verification instructions](#verification) and the README in the relevant project directory.
-- **Follow 9DVL:** [the theorem prospectus](ai/omreal/9DVL_THEOREM_PROSPECTUS.md), [canonical status](ai/omreal/NINE_DIAGONAL_STATUS_V7.md), the [D3 shared-plane checkpoint](research/d3_shared_plane_cut_20261129/REPORT.md), and the [D9 path-bank checkpoint](research/d9_path_bank_20261125/README.md).
+- **Follow 9DVL:** [the theorem prospectus](ai/omreal/9DVL_THEOREM_PROSPECTUS.md), [canonical status](ai/omreal/NINE_DIAGONAL_STATUS_V7.md), the [D3 Weyl rank-2 reduction](research/d3_weyl_rank2_reduction_20261201/REPORT.md), the [D3 shared-plane checkpoint](research/d3_shared_plane_cut_20261129/REPORT.md), and the [D9 path-bank checkpoint](research/d9_path_bank_20261125/README.md).
 - **Explore the detailed research record:** [previous front-page research history](README_RESEARCH_HISTORY.md) and [`reviews/`](reviews/).
 
 ## Selected results and research
@@ -36,7 +36,7 @@ selected routes and authorizations are not current authority. The [V9 state](ai/
 The universal D9 cut opening gate failed closed, as recorded in the historical
 [`CANONICAL_RESEARCH_STATE_V4.json`](ai/omreal/data/CANONICAL_RESEARCH_STATE_V4.json) checkpoint.
 
-The [D3 shared-plane checkpoint](research/d3_shared_plane_cut_20261129/REPORT.md) proves noncompactness for ten whole-source orbits and reduces the local working remainder from 854,777 to 854,767. Universal triple-wall noncompactness and D3 remain open. See the [canonical status](ai/omreal/NINE_DIAGONAL_STATUS_V7.md) and [the detailed historical record](README_RESEARCH_HISTORY.md).
+The [D3 shared-plane checkpoint](research/d3_shared_plane_cut_20261129/REPORT.md) proves noncompactness for ten whole-source orbits and reduces the local working remainder from 854,777 to 854,767. Subsequent exact certificates in the [D3 binomial-saddle audit](research/d3_binomial_saddle_20261130/REPORT.md) refute real submersion even on the positive sector of Plücker binomials while confirming balanced `(4+, 3-)` / `(3+, 4-)` saddles, and the [D3 Weyl rank-2 reduction](research/d3_weyl_rank2_reduction_20261201/REPORT.md) proves symbolically across all six $S_8$-orbits (26,740 catalog factors) that $\operatorname{Hess}(\Phi_f)|_{\ker(d\Phi_f)}$ factors as a rank-2 hyperbolic form, reducing global saddle openness on the 854,767-row remainder to pure-pair smoothness and pair curvature balance. Universal triple-wall noncompactness and D3 remain open. See the [canonical status](ai/omreal/NINE_DIAGONAL_STATUS_V7.md) and [the detailed historical record](README_RESEARCH_HISTORY.md).
 
 ### Non-realizability and other work
 

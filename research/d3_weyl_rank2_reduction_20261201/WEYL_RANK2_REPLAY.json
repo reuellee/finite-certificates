@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "theorem_score": "2/9",
+  "pinned_remainder_rows": 854767,
+  "pinned_remainder_sha256": "12c358801d53af1dfeeb88e2636cccbfd996a45da0a45451bcaf27968a556987",
+  "catalog_6_orbit_partition": {
+    "type48": 420,
+    "type49": 10080,
+    "type36": 840,
+    "type51": 5040,
+    "type50": 10080,
+    "type38": 280
+  },
+  "universal_rank2_hyperbolicity_symbolic_proofs": {
+    "type36_fid132": {
+      "checked_entries": 36,
+      "minor_cols": [
+        7,
+        8
+      ],
+      "minor_poly_terms": 3
+    },
+    "type38_fid3006": {
+      "checked_entries": 36,
+      "minor_cols": [
+        4,
+        6
+      ],
+      "minor_poly_terms": 77
+    },
+    "type48_fid123": {
+      "checked_entries": 36,
+      "minor_cols": [
+        7,
+        8
+      ],
+      "minor_poly_terms": 3
+    },
+    "type49_fid142": {
+      "checked_entries": 36,
+      "minor_cols": [
+        4,
+        8
+      ],
+      "minor_poly_terms": 3
+    },
+    "type49_fid2267": {
+      "checked_entries": 36,
+      "minor_cols": [
+        3,
+        5
+      ],
+      "minor_poly_terms": 12
+    },
+    "type50_fid5563": {
+      "checked_entries": 36,
+      "minor_cols": [
+        3,
+        5
+      ],
+      "minor_poly_terms": 12
+    },
+    "type51_fid63": {
+      "checked_entries": 36,
+      "minor_cols": [
+        1,
+        3
+      ],
+      "minor_poly_terms": 108
+    }
+  },
+  "single_wall_fixed_4plane_affine_flats": {
+    "type36_fid132": {
+      "d567": [
+        0,
+        1,
+        1
+      ],
+      "exact_affine_flat_dim": 7,
+      "max_nplus_or_nminus_bound": 1
+    },
+    "type38_fid3006": {
+      "d567": [
+        1,
+        2,
+        1
+      ],
+      "exact_affine_flat_dim": 5,
+      "max_nplus_or_nminus_bound": 3
+    },
+    "type48_fid123": {
+      "d567": [
+        0,
+        0,
+        2
+      ],
+      "exact_affine_flat_dim": 7,
+      "max_nplus_or_nminus_bound": 1
+    },
+    "type49_fid142": {
+      "d567": [
+        0,
+        1,
+        1
+      ],
+      "exact_affine_flat_dim": 7,
+      "max_nplus_or_nminus_bound": 1
+    },
+    "type50_fid5563": {
+      "d567": [
+        1,
+        1,
+        1
+      ],
+      "exact_affine_flat_dim": 6,
+      "max_nplus_or_nminus_bound": 2
+    },
+    "type51_fid63": {
+      "d567": [
+        1,
+        1,
+        1
+      ],
+      "exact_affine_flat_dim": 6,
+      "max_nplus_or_nminus_bound": 2
+    }
+  },
+  "exhaustive_k12_max_pair_flat_dim_dist": {
+    "2": 609987,
+    "3": 239494,
+    "4": 5286
+  },
+  "adversarial_corruptions_rejected": 4,
+  "corruption_controls": {
+    "wrong_sign_type49_2267": "REJECTED: AssertionError: corrupt_2267: polynomial identity failed at (3,5), 30 leftover terms",
+    "wrong_sign_type51_63": "REJECTED: AssertionError: corrupt_63: polynomial identity failed at (1,1), 336 leftover terms",
+    "wrong_minor_cols_type48_123": "REJECTED: AssertionError: corrupt_123: 2x2 minor vanishes identically",
+    "wrong_pivot_grad_zero_type36": "REJECTED: AssertionError: corrupt_132: zero pivot gradient"
+  }
+}
