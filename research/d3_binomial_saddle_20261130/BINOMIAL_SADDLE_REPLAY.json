@@ -1,0 +1,207 @@
+{
+  "status": "PASS",
+  "theorem_score": "2/9",
+  "pinned_remainder_rows": 854767,
+  "pinned_remainder_sha256": "12c358801d53af1dfeeb88e2636cccbfd996a45da0a45451bcaf27968a556987",
+  "pgl4_invariance_verified": true,
+  "mobius_second_derivative_collapse_2267": {
+    "5": {
+      "s_samples": [
+        0.0,
+        0.3333333333333333,
+        -0.4,
+        2.0
+      ],
+      "exact_constant": true
+    },
+    "6": {
+      "s_samples": [
+        0.0,
+        0.3333333333333333,
+        -0.4,
+        2.0
+      ],
+      "exact_constant": true
+    },
+    "7": {
+      "s_samples": [
+        0.0,
+        0.3333333333333333,
+        -0.4,
+        2.0
+      ],
+      "exact_constant": true
+    }
+  },
+  "witnesses": {
+    "B2": {
+      "row_index": 232157,
+      "triple": [
+        2267,
+        4617,
+        20770
+      ],
+      "target": 2267,
+      "center_kkt_residual_max": 7.876570464786261e-16,
+      "krawczyk_contraction_ratio": 7.843055642029027e-06,
+      "norm_inf_I_minus_Y_DF": 7.829205022021201e-06,
+      "R_enclosure": [
+        2.635290126425901,
+        2.6352901502528496
+      ],
+      "R_strictly_positive": true,
+      "min_raw_parent_bracket_abs": 0.1079835974612706,
+      "hessian_signature": [
+        4,
+        3
+      ],
+      "min_gershgorin_margin": 0.10825974006867724,
+      "deg_le1_single_point_curvatures_5_6_7": {
+        "5": {
+          "dim_Vp": 1,
+          "kappa_enclosure": [
+            -0.23834558142963666,
+            -0.2383453840738966
+          ],
+          "sign": "-"
+        },
+        "6": {
+          "dim_Vp": 1,
+          "kappa_enclosure": [
+            0.158744047020656,
+            0.15874449284401446
+          ],
+          "sign": "+"
+        },
+        "7": {
+          "dim_Vp": 2,
+          "signature": [
+            2,
+            0
+          ],
+          "det2_enclosure": [
+            0.3111494764029112,
+            0.3111495625801815
+          ],
+          "tr2_enclosure": [
+            1.253461651551798,
+            1.253461776791494
+          ]
+        }
+      }
+    },
+    "B1": {
+      "row_index": 750646,
+      "triple": [
+        5563,
+        4843,
+        19456
+      ],
+      "target": 5563,
+      "center_kkt_residual_max": 3.380245382312133e-16,
+      "krawczyk_contraction_ratio": 1.0267751213758787e-05,
+      "norm_inf_I_minus_Y_DF": 1.021959731844638e-05,
+      "R_enclosure": [
+        -0.31271966136646917,
+        -0.31271965818186054
+      ],
+      "R_strictly_positive": false,
+      "min_raw_parent_bracket_abs": 0.109007608363643,
+      "hessian_signature": [
+        3,
+        4
+      ],
+      "min_gershgorin_margin": 0.19741082385000597,
+      "deg_le1_single_point_curvatures_5_6_7": {
+        "5": {
+          "dim_Vp": 1,
+          "kappa_enclosure": [
+            1.9335949522712566,
+            1.933596247119512
+          ],
+          "sign": "+"
+        },
+        "6": {
+          "dim_Vp": 1,
+          "kappa_enclosure": [
+            0.7213245994349047,
+            0.7213253176161142
+          ],
+          "sign": "+"
+        },
+        "7": {
+          "dim_Vp": 1,
+          "kappa_enclosure": [
+            0.5078059459245973,
+            0.5078066911068806
+          ],
+          "sign": "+"
+        }
+      }
+    },
+    "B3": {
+      "row_index": 433362,
+      "triple": [
+        2267,
+        8066,
+        25495
+      ],
+      "target": 2267,
+      "center_kkt_residual_max": 3.777780620045908e-16,
+      "krawczyk_contraction_ratio": 2.642875742167989e-05,
+      "norm_inf_I_minus_Y_DF": 2.6390311085382473e-05,
+      "R_enclosure": [
+        -0.25847369598043907,
+        -0.25847369272056775
+      ],
+      "R_strictly_positive": false,
+      "min_raw_parent_bracket_abs": 0.01110600652057707,
+      "hessian_signature": [
+        3,
+        4
+      ],
+      "min_gershgorin_margin": 0.26393193067073634,
+      "deg_le1_single_point_curvatures_5_6_7": {
+        "5": {
+          "dim_Vp": 1,
+          "kappa_enclosure": [
+            -0.18656413374622133,
+            -0.1865639173440094
+          ],
+          "sign": "-"
+        },
+        "6": {
+          "dim_Vp": 1,
+          "kappa_enclosure": [
+            -2.10937643607737,
+            -2.109374573839831
+          ],
+          "sign": "-"
+        },
+        "7": {
+          "dim_Vp": 2,
+          "signature": [
+            1,
+            1
+          ],
+          "det2_enclosure": [
+            -3.506518272623867e-05,
+            -3.506510680199647e-05
+          ],
+          "tr2_enclosure": [
+            -0.013510260394638946,
+            -0.013510255975205518
+          ]
+        }
+      }
+    }
+  },
+  "adversarial_corruptions_rejected": 5,
+  "corruption_controls": {
+    "b2_shifted_center": "REJECTED: AssertionError: B2 Krawczyk failed: ok=False, ||I-Y*DF||=7.810749622380296e-06",
+    "b2_wrong_definite_sig_7_0": "REJECTED: AssertionError: B2 expected signature (7, 0), got (4, 3)",
+    "b2_dropped_parent_bracket": "REJECTED: AssertionError: B2 parent bracket (0, 1, 2, 3) contains zero",
+    "b1_shifted_center": "REJECTED: AssertionError: B1 Krawczyk failed: ok=False, ||I-Y*DF||=1.0229816547432852e-05",
+    "b3_wrong_sig_4_3": "REJECTED: AssertionError: B3 expected signature (4, 3), got (3, 4)"
+  }
+}
