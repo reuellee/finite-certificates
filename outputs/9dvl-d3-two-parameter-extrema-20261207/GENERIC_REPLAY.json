@@ -1,0 +1,43 @@
+{
+  "input_sha256": "4e5b8e3837c5d5c9ac62f7a2c137ebc74c533536ae10137a38e3b398cceb241e",
+  "cubic_sha256": "aed6fa550e05ad72179be75a2da274fc118a27ad7110923dfcb1c6704b359090",
+  "row": 347490,
+  "triple": [
+    2267,
+    6219,
+    12616
+  ],
+  "fixed_base": {
+    "d": 2,
+    "f": 3,
+    "g": 5
+  },
+  "free_base": [
+    "h",
+    "i"
+  ],
+  "patches": [
+    {
+      "patch": 0,
+      "unit_ideal_at_h7_i4": true,
+      "basis": [
+        "1"
+      ]
+    },
+    {
+      "patch": 1,
+      "unit_ideal_at_h7_i4": true,
+      "basis": [
+        "1"
+      ]
+    },
+    {
+      "patch": 2,
+      "unit_ideal_at_h7_i4": true,
+      "basis": [
+        "1"
+      ]
+    }
+  ],
+  "whole_source_closures": 0
+}
