@@ -33,7 +33,7 @@ At `h=7`, `F(7,i)` has degree 19 and is irreducible over the rationals. Exact re
 | 3.90794048 | Crossing node | + |
 | 7.67566252 | Crossing node | − |
 
-The types follow from exact nonzero signs of the affine direction Hessian determinant, obtained by rational interval evaluation. At the acnode `D_h≠0`. Holding the direction fixed, the implicit function theorem solves `D=0` for `h` through the point for nearby `i) on both sides. All parent brackets and the radial pivot persist by continuity. Thus this strict acnode cannot be a local extremum of `i` when `h` is allowed to vary. It gives an actual catalog counterexample to excluding strict acnodes in every common-parent fiber. It provides no compact-component example.
+The types follow from exact nonzero signs of the affine direction Hessian determinant, obtained by rational interval evaluation. At the acnode `D_h≠0`. Holding the direction fixed, the implicit function theorem solves `D=0` for `h` through the point for nearby `i` on both sides. All parent brackets and the radial pivot persist by continuity. Thus this strict acnode cannot be a local extremum of `i` when `h` is allowed to vary. It gives an actual catalog counterexample to excluding strict acnodes in every common-parent fiber. It provides no compact-component example.
 
 ## Finite residual test for i extrema
 
